@@ -1,5 +1,7 @@
 # LinkShrink API
 
+*API REST de acortador de URLs (FastAPI + SQLAlchemy) con autenticación JWT y rate limiting.*
+
 A small, well-tested URL shortener REST API built with **FastAPI**, **SQLAlchemy** and **JWT authentication**. Built as a backend-architecture portfolio piece: clean separation of routers/models/schemas, request validation, scoped ownership of resources, rate limiting, and a full automated test suite.
 
 ## Features
